@@ -1,0 +1,41 @@
+{% extends 'main/base.html' %}
+
+{% block content %}
+    <h1>Мои заявки</h1>
+    <div class="course-card">
+    {% if applications %}
+    <table>
+        <tr>
+            <th>Курс</th>
+            <th>Дата начала</th>
+            <th>Способ оплаты</th>
+            <th>Статус</th>
+            <th>Действия</th>
+        </tr>
+        {% for app in applications %}
+        <tr>
+            <td>{{ app.course.name }}</td>
+            <td>{{ app.desired_start_date }}</td>
+            <td>{{ app.get_payment_method_display }}</td>
+            <td>
+                {{ app.get_status_display }}
+            </td>
+            <td>
+                {% if app.status == 'completed' %}
+                    {% if app.has_review %}
+                        <span class="done">Отзыв оставлен</span>
+                    {% else %}
+                        <a href="{% url 'create_review' app.id %}">Оставить отзыв</a>
+                    {% endif %}
+                {% endif %}
+            </td>
+        </tr>
+        {% endfor %}
+    </table>
+    <a class="order-btn" href="{% url 'create_course' %}">Подать новую заявку</a>
+    {% else %}
+    <h2 class="no_orders">У вас пока нет заявок на обучение</h2>
+    <a class="order-btn" href="{% url 'create_course' %}">Подать новую заявку</a>
+    {% endif %}
+</div>
+{% endblock %}

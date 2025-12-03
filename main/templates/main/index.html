@@ -1,0 +1,88 @@
+{% extends 'main/base.html' %}
+{% load static %}
+
+{% block content %}
+<h1 class="title">Наши курсы</h1>
+<div class="slider">
+	<div class="slides">
+		<div class="slide">
+			<div class="course-info">
+				<h2>Записывайтесь на курсы!</h2>
+				<p>
+					Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita et molestiae quas magnam
+					vero cumque, fugit suscipit ut ipsa sit unde ullam eum perferendis nemo voluptatibus
+					maxime a veniam autem!
+				</p>
+				{% if user.is_authenticated %}
+				<a class="sign" href="{% url 'create_course' %}">Записаться на курс</a>
+				{% else %}
+				<div class="nav-auth">
+					<a href="{% url 'login' %}">Вход</a>
+					<a href="{% url 'auth' %}">Регистрация</a>
+				</div>
+				{% endif %}
+			</div>
+			<img src="{% static 'img/courses.png' %}" alt="" />
+		</div>
+		<div class="slide">
+			<div class="course-info">
+				<h2>Основы алгоритмизации и программирования</h2>
+				<p>
+					Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita et molestiae quas magnam
+					vero cumque, fugit suscipit ut ipsa sit unde ullam eum perferendis nemo voluptatibus
+					maxime a veniam autem!
+				</p>
+				{% if user.is_authenticated %}
+				<a class="sign" href="{% url 'create_course' %}">Записаться на курс</a>
+				{% else %}
+				<div class="nav-auth">
+					<a href="">Вход</a>
+					<a href="">Регистрация</a>
+				</div>
+				{% endif %}
+			</div>
+			<img src="{% static 'img/algo.jpg' %}" alt="" />
+		</div>
+		<div class="slide">
+			<div class="course-info">
+				<h2>Веб-дизайн</h2>
+				<p>
+					Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita et molestiae quas magnam
+					vero cumque, fugit suscipit ut ipsa sit unde ullam eum perferendis nemo voluptatibus
+					maxime a veniam autem!
+				</p>
+				{% if user.is_authenticated %}
+				<a class="sign" href="{% url 'create_course' %}">Записаться на курс</a>
+				{% else %}
+				<div class="nav-auth">
+					<a href="">Вход</a>
+					<a href="">Регистрация</a>
+				</div>
+				{% endif %}
+			</div>
+			<img src="{% static 'img/veb.jpg' %}" alt="" />
+		</div>
+		<div class="slide">
+			<div class="course-info">
+				<h2>Основы проектирования баз данных</h2>
+				<p>
+					Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita et molestiae quas magnam
+					vero cumque, fugit suscipit ut ipsa sit unde ullam eum perferendis nemo voluptatibus
+					maxime a veniam autem!
+				</p>
+				{% if user.is_authenticated %}
+				<a class="sign" href="{% url 'create_course' %}">Записаться на курс</a>
+				{% else %}
+				<div class="nav-auth">
+					<a href="">Вход</a>
+					<a href="">Регистрация</a>
+				</div>
+				{% endif %}
+			</div>
+			<img src="{% static 'img/baza.jpg' %}" alt="" />
+		</div>
+	</div>
+	<button class="prev">&#10094;</button>
+	<button class="next">&#10095;</button>
+</div>
+{% endblock %}

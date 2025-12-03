@@ -1,0 +1,308 @@
+body {
+	background-color: #ececec;
+	min-height: 100vh;
+}
+
+.container {
+	width: 100%;
+	margin: 0 auto;
+}
+
+		h1 {
+			font-size: 28px;
+			font-family: 'Montserrat', sans-serif;
+			text-align: center;
+		}
+
+header {
+	background-color: white;
+	.container {
+		display: flex;
+		justify-content: space-around;
+		padding: 1rem 0;
+		margin-bottom: 2rem;
+		.main-title {
+			color: black;
+		}
+	}
+	nav {
+		display: flex;
+		align-items: center;
+		gap: 1rem;
+		a {
+			color: black;
+			font-size: 20px;
+		}
+	}
+}
+
+.nav-auth {
+	display: flex;
+	place-items: center;
+	gap: 1rem;
+	justify-content: center;
+	a {
+		width: 150px;
+		padding: 0.5rem 0;
+		text-align: center;
+		place-items: center;
+		font-size: 20px;
+		color: rgb(255, 255, 255);
+		background-color: #00214e;
+		border-radius: 10px;
+	}
+	a:hover {
+		background-color: #001430;
+	}
+	a:first-child {
+		background-color: #ed0027;
+	}
+	a:first-child:hover {
+		background-color: #d60125;
+	}
+	p {
+		font-size: 20px;
+	}
+}
+
+.title {
+	font-size: 32px;
+	text-align: center;
+	font-family: 'inter', sans-serif;
+}
+
+.slider {
+	width: 65%;
+	background-color: white;
+	padding: 3rem;
+	border-radius: 20px;
+	overflow: hidden;
+	position: relative;
+	margin: 2rem auto;
+	.slides {
+		gap: 20%;
+		display: flex;
+		transition: transform 0.5s ease-in-out;
+		.slide {
+			width: 100%;
+			flex-shrink: 0;
+			display: flex;
+			gap: 4rem;
+			img {
+				width: 500px;
+				border-radius: 20px;
+				display: block;
+			}
+			h2 {
+				font-size: 48px;
+				font-family: 'inter', sans-serif;
+				margin-bottom: 2rem;
+				font-weight: 600;
+			}
+			p {
+				font-size: 20px;
+				margin-bottom: 3rem;
+			}
+		}
+	}
+}
+
+.prev,
+.next {
+	position: absolute;
+	top: 50%;
+	transform: translateY(-50%);
+	color: black;
+	padding: 10px;
+	cursor: pointer;
+	font-size: 30px;
+}
+
+.prev {
+	left: 5px;
+}
+
+.next {
+	right: 5px;
+}
+
+.sign {
+	padding: 1rem 1rem;
+	font-size: 20px;
+	color: rgb(255, 255, 255);
+	background-color: #ed0027;
+	border-radius: 10px;
+}
+
+.sign:hover {
+	background-color: #d60125;
+}
+
+.sign-up {
+	width: 100%;
+	margin: 0 auto;
+}
+
+.sign-container {
+	width: 100%;
+	height: 100%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 15px;
+}
+
+.sign-card {
+	background-color: white;
+	width: 500px;
+	border-radius: 10px;
+	padding: 2rem;
+	margin-bottom: 2rem;
+	box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+	h2 {
+		margin-bottom: 2rem;
+		font-size: 24px;
+		font-family: 'inter', sans-serif;
+		text-align: center;
+	}
+	.form-group {
+		margin: 0.5rem 0;
+		background-color: white;
+		border: 1px solid #e6e6e6;
+		input {
+			background-color: transparent;
+			display: block;
+			width: 100%;
+			height: 60px;
+			padding: 1rem;
+			font-size: 16px;
+		}
+	}
+	button {
+		margin: 2rem 0;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		padding: 20px;
+		width: 100%;
+		height: 50px;
+		background-color: #00214e;
+		color: white;
+		font-size: 20px;
+	}
+}
+
+.form-menu {
+	display: flex;
+	justify-content: space-between;
+}
+
+.messages {
+	margin-top: 1.5rem;
+	li {
+		color: red;
+		font-size: 18px;
+	}
+}
+
+.course-card {
+	background-color: white;
+	box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+	border-radius: 10px;
+	margin: 2rem auto;
+	padding: 2rem;
+	width: 1000px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	text-align: center;
+	table {
+		justify-content: center;
+		border-spacing: 15px 50px;
+		text-align: center;
+	}
+	h2 {
+		font-size: 20px;
+		margin-bottom: 2rem;
+	}
+	label {
+		margin: 1rem 0;
+		font-size: 18px;
+		align-items: center;
+	}
+}
+
+.form-group-review {
+	gap: 1rem;
+	margin: 1rem;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	textarea {
+		border: 1px solid #e6e6e6;
+	}
+}
+
+.order-btn {
+	margin-top: 2rem;
+	text-align: center;
+	width: 30%;
+	padding: 0.5rem;
+	background-color: #ed0027;
+	color: white;
+	font-size: 18px;
+	border-radius: 10px;
+}
+.order-btn:hover {
+	background-color: #d60125;
+}
+
+.order-btn-send {
+	margin-top: 2rem;
+	text-align: center;
+	width: 100%;
+	padding: 0.5rem;
+	background-color: #ed0027;
+	color: white;
+	font-size: 18px;
+}
+
+.order-btn-send:hover {
+	background-color: #d60125;
+}
+
+.order-btn-reject {
+	margin-top: 2rem;
+	text-align: center;
+	width: 30%;
+	padding: 0.5rem;
+	background-color: #ed0027;
+	color: white;
+	font-size: 18px;
+	border-radius: 10px;
+	background-color: #00214e;
+}
+
+.order-btn-reject:hover {
+	background-color: #001430;
+}
+
+.no_orders {
+	font-size: 20px;
+	text-align: center;
+}
+
+.form-group-course {
+	padding: 1rem;
+	display: flex;
+	justify-content: space-between;
+}
+
+
+select {
+	text-align: center;
+}
+
+.done {
+	color: #27ae60;
+}

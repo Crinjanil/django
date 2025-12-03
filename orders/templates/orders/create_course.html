@@ -1,0 +1,17 @@
+{% extends 'main/base.html' %}
+
+{% block content %}
+ <h1>Формирование заявки</h1>
+<div class="course-card">
+    <form method="post">
+        {% csrf_token %}
+        {% for field in form %}
+            <div class="form-group-course">
+                <label class="course-label" >{{ field.label }}:</label>
+                {{ field }}
+            </div>
+        {% endfor %}
+       <p><button class="order-btn-send" type="submit">Отправить заявку</button></p>
+    </form>
+</div>
+{% endblock %}
